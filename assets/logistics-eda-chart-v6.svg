@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Logistics Visual Analytics — delivery status distribution"><title>Logistics Visual Analytics — delivery status distribution</title>
+<rect x="1" y="1" width="1198" height="318" rx="10" fill="#F8FAFC" stroke="#D1DCE6" stroke-width="2"/>
+<rect x="1" y="1" width="11" height="318" rx="5" fill="#0F766E"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<text x="48" y="52" font-size="14" font-weight="700" letter-spacing="2.5" fill="#0F766E">EXPLORATORY DATA ANALYSIS</text>
+<text x="45" y="112" font-size="47" font-weight="700" fill="#172B4D">Logistics Visual</text>
+<text x="45" y="166" font-size="47" font-weight="700" fill="#0F766E">Analytics</text>
+<text x="48" y="211" font-size="20" fill="#46566B">Discover patterns, trends and anomalies.</text>
+<text x="48" y="243" font-size="17" fill="#64748B">Pandas · NumPy · Matplotlib · Seaborn</text>
+<rect x="48" y="268" width="204" height="28" rx="4" fill="#DDEEEB"/><text x="59" y="287" font-size="13" font-weight="600" fill="#0F766E">10 analytical visualizations</text>
+</g>
+<g transform="translate(552 25)" font-family="Arial,Helvetica,sans-serif">
+<rect width="620" height="270" rx="8" fill="#FFFFFF" stroke="#D8E2E9"/>
+<text x="24" y="30" font-size="16" font-weight="700" letter-spacing="1" fill="#172B4D">DELIVERY STATUS</text><text x="24" y="51" font-size="13" fill="#64748B">Order-item record counts</text>
+<text x="24" y="93" font-size="14" font-weight="600" fill="#334155">Late delivery</text><rect x="164" y="77" width="330" height="23" rx="3" fill="#EDF2F6"/><rect x="164" y="77" width="326.62" height="23" rx="3" fill="#D97706"/><text x="593" y="93" text-anchor="end" font-size="14" font-weight="700" fill="#334155">98,977</text><text x="24" y="136" font-size="14" font-weight="600" fill="#334155">Advance</text><rect x="164" y="120" width="330" height="23" rx="3" fill="#EDF2F6"/><rect x="164" y="120" width="137.25" height="23" rx="3" fill="#0F766E"/><text x="593" y="136" text-anchor="end" font-size="14" font-weight="700" fill="#334155">41,592</text><text x="24" y="179" font-size="14" font-weight="600" fill="#334155">On time</text><rect x="164" y="163" width="330" height="23" rx="3" fill="#EDF2F6"/><rect x="164" y="163" width="106.25" height="23" rx="3" fill="#2563EB"/><text x="593" y="179" text-anchor="end" font-size="14" font-weight="700" fill="#334155">32,196</text><text x="24" y="222" font-size="14" font-weight="600" fill="#334155">Cancelled</text><rect x="164" y="206" width="330" height="23" rx="3" fill="#EDF2F6"/><rect x="164" y="206" width="25.59" height="23" rx="3" fill="#94A3B8"/><text x="593" y="222" text-anchor="end" font-size="14" font-weight="700" fill="#334155">7,754</text>
+<text x="164" y="255" text-anchor="start" font-size="12" fill="#748399">0</text><text x="494" y="255" text-anchor="end" font-size="12" fill="#748399">100,000</text><path d="M164 244H494" stroke="#C7D6E2"/>
+</g></svg>
