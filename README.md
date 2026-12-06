@@ -1,4 +1,4 @@
-![Logistics Exploratory Data Analysis & Visualization](assets/project-banner.svg)
+![Logistics Exploratory Data Analysis & Visualization](assets/project-banner-white-v3.svg)
 
 # Logistics Exploratory Data Analysis & Visualization
 
