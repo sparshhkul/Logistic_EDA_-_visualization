@@ -1,4 +1,4 @@
-![Logistics Exploratory Data Analysis & Visualization](assets/project-banner-motion-v5.svg)
+![Logistics Exploratory Data Analysis & Visualization](assets/logistics-eda-chart-v6.svg)
 
 # Logistics Exploratory Data Analysis & Visualization
 
